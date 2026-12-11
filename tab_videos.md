@@ -10,6 +10,10 @@ tags: example-tag
 
 All the spotlights covered so far
 
+## OWASP Spotlight - Project 41 - OWASP DecodeBox
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/V1nVBkVhEdU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## OWASP Spotlight - Project 40 - OWASP CVE Lite CLI
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/plxcVWhdBTM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
